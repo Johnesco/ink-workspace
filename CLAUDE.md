@@ -35,3 +35,5 @@ python C:/code/ifhub/tools/ship.py <game>
 ```
 
 Contract: `C:\code\ifhub\docs\publishing.md`.
+
+**Where a change belongs.** A game owns how it plays; the hub owns how it ships. Story, tests, engine version, and this folder's own docs are the game's business. Anything that would force more than one game repo to move — a new `ifhub.conf` key, a new source extension, what the hub renders, what `ship.py` or `publish.py` write into a game folder — is a hub decision: ticket it in `Johnesco/ifhub` and do not change the contract from here. See "Who decides what" in `C:\code\ifhub\docs\sdlc.md`.
